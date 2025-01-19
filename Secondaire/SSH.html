@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SSH</title>
+    <link rel="stylesheet" href="../css/Style.css">
+</head>
+<body>
+<header>
+    <nav>
+        <ul>
+            <li><a href="../RapportSAE.html">Accueil</a></li>
+            <li><a href="CUG.html">Création d'un utilisateur et d'un groupe</a></li>
+            <li><a href="CDU.html">Création d'un deuxième utilisateur</a></li>
+            <li><a href="CMAR.html">Changement du mode d’accès réseaux</a></li>
+            <li><a href="SSH.html">SSH</a></li>
+            <li><a href="FRHTML.html">Fichier Rapport en HTML</a></li>
+            <li><a href="Question.html">Question</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <h1>Configuration du serveur SSH</h1>
+        <p>
+            La configuration du serveur SSH était essentielle pour permettre l'accès distant sécurisé à la machine
+            virtuelle. Voici les étapes suivies :
+        </p>
+        <ul>
+            <li>Installation du serveur SSH :
+                <pre><code>sudo apt update
+sudo apt install openssh-server</code></pre>
+            </li>
+            <li>Activation et démarrage du service SSH :
+                <pre><code>sudo systemctl enable ssh
+sudo systemctl start ssh</code></pre>
+            </li>
+            <li>Vérification que le service SSH est actif :
+                <pre><code>sudo systemctl status ssh</code></pre>
+            </li>
+            <li>Test de la connexion SSH depuis une autre machine :
+                <pre><code>ssh utilisateur@adresse_ip_de_la_vm</code></pre>
+            </li>
+        </ul>
+        <p>
+            Une fois configuré, le serveur SSH a permis de gérer la machine virtuelle à distance et d'utiliser des
+            outils comme WebStorm pour éditer les fichiers directement sur le serveur.
+        </p>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 Rapport SAE 1.03</p>
+</footer>
+</body>
+</html>
